@@ -113,8 +113,8 @@ if test -f "/usr/bin/switch.sh"; then
   abbr kn="switch namespace"
 fi
 abbr k="kubectl"
-# abbr kc="kubie ctx"
-# abbr kn="kubie ns"
+abbr kc="switch"
+abbr kn="switch ns"
 abbr kf="kubectl fuzzy"
 # abbr kd="kubectl run -i --rm --restart=Never \"debug-\$(randomChar 10)\" --image=nicolaka/netshoot"
 abbr kd="kubectl run \"tmp-shell-\$(randomChar 10)\" --rm -i --tty --restart=Never --image nicolaka/netshoot"
