@@ -60,6 +60,7 @@ source $my_features/ssh-agent.zsh
 source $my_plugins/ohmyzsh/plugins/ssh-agent/ssh-agent.plugin.zsh
 
 source $my_modules/keys.zsh
+source $my_features/fzf.zsh
 source $my_modules/completion.zsh
 source $my_modules/aliases.zsh
 source $my_modules/correction.zsh

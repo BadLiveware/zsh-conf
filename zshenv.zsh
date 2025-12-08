@@ -20,8 +20,9 @@ export KUSTOMIZE_PLUGIN_HOME="/usr/local/bin/"
 
 export CLOUDSDK_PYTHON_SITEPACKAGES=1
 
-script_dir=${0:a:h}
-. "${script_dir}/secret.zshenv.zsh"
+local this_file="${(%):-%N}"
+local script_dir="${this_file:P:h}"
+source "${script_dir}/secret.zshenv.zsh"
 
 export TEST_ENVIRONMENT=dev-ops
 export KUBERNETES_BASE_URL=".tradera.service"
